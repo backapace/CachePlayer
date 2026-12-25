@@ -1,0 +1,425 @@
+{
+  "method": "OpenSSL AES-128-CBC with PKCS#7 padding; playlist IV or media sequence encoded as 128-bit big-endian IV; check every 188-byte MPEG-TS sync byte and PAT PID presence",
+  "playlists_tested": 20,
+  "segments_tested": 24,
+  "passed": 24,
+  "results": [
+    {
+      "playlist": "-ZePHW6cDGFIyjWKB34XRw/index.m3u8",
+      "segment": "seg-1-v1.ts",
+      "sequence": 1,
+      "key_bytes": 16,
+      "aes_padding_valid": true,
+      "decrypted_bytes": 523768,
+      "ts_188_byte_alignment": true,
+      "all_ts_sync_bytes_valid": true,
+      "has_PAT_PID_0": true,
+      "pids": [
+        0,
+        256,
+        4095
+      ],
+      "result": "pass"
+    },
+    {
+      "playlist": "-ZhWeK3gd0a-x4GSd1JJSy/index.m3u8",
+      "segment": "seg-1-v1-a1.ts",
+      "sequence": 1,
+      "key_bytes": 16,
+      "aes_padding_valid": true,
+      "decrypted_bytes": 10368952,
+      "ts_188_byte_alignment": true,
+      "all_ts_sync_bytes_valid": true,
+      "has_PAT_PID_0": true,
+      "pids": [
+        0,
+        256,
+        257,
+        4095
+      ],
+      "result": "pass"
+    },
+    {
+      "playlist": "-ZhWeK3gd0a-x4GSd1JJSy/index.m3u8",
+      "segment": "seg-20-v1-a1.ts",
+      "sequence": 20,
+      "key_bytes": 16,
+      "aes_padding_valid": true,
+      "decrypted_bytes": 8094904,
+      "ts_188_byte_alignment": true,
+      "all_ts_sync_bytes_valid": true,
+      "has_PAT_PID_0": true,
+      "pids": [
+        0,
+        256,
+        257,
+        4095
+      ],
+      "result": "pass"
+    },
+    {
+      "playlist": "-_nsJx_ev8pcVvNT0nAP9w/index.m3u8",
+      "segment": "seg-1-v1.ts",
+      "sequence": 1,
+      "key_bytes": 16,
+      "aes_padding_valid": true,
+      "decrypted_bytes": 192888,
+      "ts_188_byte_alignment": true,
+      "all_ts_sync_bytes_valid": true,
+      "has_PAT_PID_0": true,
+      "pids": [
+        0,
+        256,
+        4095
+      ],
+      "result": "pass"
+    },
+    {
+      "playlist": "-hL15XULHKD_50CI-Ls5Uy/index.m3u8",
+      "segment": "seg-1-v1-a1.ts",
+      "sequence": 1,
+      "key_bytes": 16,
+      "aes_padding_valid": true,
+      "decrypted_bytes": 3670136,
+      "ts_188_byte_alignment": true,
+      "all_ts_sync_bytes_valid": true,
+      "has_PAT_PID_0": true,
+      "pids": [
+        0,
+        256,
+        257,
+        4095
+      ],
+      "result": "pass"
+    },
+    {
+      "playlist": "-hL15XULHKD_50CI-Ls5Uy/index.m3u8",
+      "segment": "seg-56-v1-a1.ts",
+      "sequence": 56,
+      "key_bytes": 16,
+      "aes_padding_valid": true,
+      "decrypted_bytes": 3246008,
+      "ts_188_byte_alignment": true,
+      "all_ts_sync_bytes_valid": true,
+      "has_PAT_PID_0": true,
+      "pids": [
+        0,
+        256,
+        257,
+        4095
+      ],
+      "result": "pass"
+    },
+    {
+      "playlist": "-yWoWbU-QODPtI6Ch8tRTw/index.m3u8",
+      "segment": "seg-1-v1-a1.ts",
+      "sequence": 1,
+      "key_bytes": 16,
+      "aes_padding_valid": true,
+      "decrypted_bytes": 10636664,
+      "ts_188_byte_alignment": true,
+      "all_ts_sync_bytes_valid": true,
+      "has_PAT_PID_0": true,
+      "pids": [
+        0,
+        256,
+        257,
+        4095
+      ],
+      "result": "pass"
+    },
+    {
+      "playlist": "06SBZzoIbEv2N1ODKRuz4w/index.m3u8",
+      "segment": "seg-1-v1-a1.ts",
+      "sequence": 1,
+      "key_bytes": 16,
+      "aes_padding_valid": true,
+      "decrypted_bytes": 2090936,
+      "ts_188_byte_alignment": true,
+      "all_ts_sync_bytes_valid": true,
+      "has_PAT_PID_0": true,
+      "pids": [
+        0,
+        256,
+        257,
+        4095
+      ],
+      "result": "pass"
+    },
+    {
+      "playlist": "06SBZzoIbEv2N1ODKRuz4w/index.m3u8",
+      "segment": "seg-65-v1-a1.ts",
+      "sequence": 65,
+      "key_bytes": 16,
+      "aes_padding_valid": true,
+      "decrypted_bytes": 1182520,
+      "ts_188_byte_alignment": true,
+      "all_ts_sync_bytes_valid": true,
+      "has_PAT_PID_0": true,
+      "pids": [
+        0,
+        256,
+        257,
+        4095
+      ],
+      "result": "pass"
+    },
+    {
+      "playlist": "0DFNrF9pe2Umwqsz5fP9bA/index.m3u8",
+      "segment": "seg-1-v1.ts",
+      "sequence": 1,
+      "key_bytes": 16,
+      "aes_padding_valid": true,
+      "decrypted_bytes": 1131384,
+      "ts_188_byte_alignment": true,
+      "all_ts_sync_bytes_valid": true,
+      "has_PAT_PID_0": true,
+      "pids": [
+        0,
+        256,
+        4095
+      ],
+      "result": "pass"
+    },
+    {
+      "playlist": "0K2AUIqY5ZYThLPNn7ajly/index.m3u8",
+      "segment": "seg-1-v1.ts",
+      "sequence": 1,
+      "key_bytes": 16,
+      "aes_padding_valid": true,
+      "decrypted_bytes": 379384,
+      "ts_188_byte_alignment": true,
+      "all_ts_sync_bytes_valid": true,
+      "has_PAT_PID_0": true,
+      "pids": [
+        0,
+        256,
+        4095
+      ],
+      "result": "pass"
+    },
+    {
+      "playlist": "0Pk1w8C4mxOgE0-T8tXX5y/index.m3u8",
+      "segment": "seg-1-v1.ts",
+      "sequence": 1,
+      "key_bytes": 16,
+      "aes_padding_valid": true,
+      "decrypted_bytes": 183864,
+      "ts_188_byte_alignment": true,
+      "all_ts_sync_bytes_valid": true,
+      "has_PAT_PID_0": true,
+      "pids": [
+        0,
+        256,
+        4095
+      ],
+      "result": "pass"
+    },
+    {
+      "playlist": "0aiP8zY1kMy7cSNf7YAayy/index.m3u8",
+      "segment": "seg-1-v1.ts",
+      "sequence": 1,
+      "key_bytes": 16,
+      "aes_padding_valid": true,
+      "decrypted_bytes": 689208,
+      "ts_188_byte_alignment": true,
+      "all_ts_sync_bytes_valid": true,
+      "has_PAT_PID_0": true,
+      "pids": [
+        0,
+        256,
+        4095
+      ],
+      "result": "pass"
+    },
+    {
+      "playlist": "0q9Av3s__6kYVxsUKhQvty/index.m3u8",
+      "segment": "seg-1-v1.ts",
+      "sequence": 1,
+      "key_bytes": 16,
+      "aes_padding_valid": true,
+      "decrypted_bytes": 262072,
+      "ts_188_byte_alignment": true,
+      "all_ts_sync_bytes_valid": true,
+      "has_PAT_PID_0": true,
+      "pids": [
+        0,
+        256,
+        4095
+      ],
+      "result": "pass"
+    },
+    {
+      "playlist": "1-T06GXDk1QFJzrO8NfE7A/index.m3u8",
+      "segment": "seg-1-v1.ts",
+      "sequence": 1,
+      "key_bytes": 16,
+      "aes_padding_valid": true,
+      "decrypted_bytes": 845624,
+      "ts_188_byte_alignment": true,
+      "all_ts_sync_bytes_valid": true,
+      "has_PAT_PID_0": true,
+      "pids": [
+        0,
+        256,
+        4095
+      ],
+      "result": "pass"
+    },
+    {
+      "playlist": "1KlBh41CNgAh_EHXQI8RXy/index.m3u8",
+      "segment": "seg-1-v1.ts",
+      "sequence": 1,
+      "key_bytes": 16,
+      "aes_padding_valid": true,
+      "decrypted_bytes": 947896,
+      "ts_188_byte_alignment": true,
+      "all_ts_sync_bytes_valid": true,
+      "has_PAT_PID_0": true,
+      "pids": [
+        0,
+        256,
+        4095
+      ],
+      "result": "pass"
+    },
+    {
+      "playlist": "1N9xUg5otxEW0VgXMVHchy/index.m3u8",
+      "segment": "seg-1-v1.ts",
+      "sequence": 1,
+      "key_bytes": 16,
+      "aes_padding_valid": true,
+      "decrypted_bytes": 568888,
+      "ts_188_byte_alignment": true,
+      "all_ts_sync_bytes_valid": true,
+      "has_PAT_PID_0": true,
+      "pids": [
+        0,
+        256,
+        4095
+      ],
+      "result": "pass"
+    },
+    {
+      "playlist": "1hRURsesSCiAccOk2fFMby/index.m3u8",
+      "segment": "seg-1-v1-a1.ts",
+      "sequence": 1,
+      "key_bytes": 16,
+      "aes_padding_valid": true,
+      "decrypted_bytes": 1579576,
+      "ts_188_byte_alignment": true,
+      "all_ts_sync_bytes_valid": true,
+      "has_PAT_PID_0": true,
+      "pids": [
+        0,
+        256,
+        257,
+        4095
+      ],
+      "result": "pass"
+    },
+    {
+      "playlist": "1hRURsesSCiAccOk2fFMby/index.m3u8",
+      "segment": "seg-173-v1-a1.ts",
+      "sequence": 167,
+      "key_bytes": 16,
+      "aes_padding_valid": true,
+      "decrypted_bytes": 791480,
+      "ts_188_byte_alignment": true,
+      "all_ts_sync_bytes_valid": true,
+      "has_PAT_PID_0": true,
+      "pids": [
+        0,
+        256,
+        257,
+        4095
+      ],
+      "result": "pass"
+    },
+    {
+      "playlist": "1whgjo9i2ecRQatJEqBtaC/index.m3u8",
+      "segment": "seg-1-v1.ts",
+      "sequence": 1,
+      "key_bytes": 16,
+      "aes_padding_valid": true,
+      "decrypted_bytes": 1167480,
+      "ts_188_byte_alignment": true,
+      "all_ts_sync_bytes_valid": true,
+      "has_PAT_PID_0": true,
+      "pids": [
+        0,
+        256,
+        4095
+      ],
+      "result": "pass"
+    },
+    {
+      "playlist": "22wrTlVZtk_tMxXRWWRs6y/index.m3u8",
+      "segment": "seg-1-v1.ts",
+      "sequence": 1,
+      "key_bytes": 16,
+      "aes_padding_valid": true,
+      "decrypted_bytes": 1468280,
+      "ts_188_byte_alignment": true,
+      "all_ts_sync_bytes_valid": true,
+      "has_PAT_PID_0": true,
+      "pids": [
+        0,
+        256,
+        4095
+      ],
+      "result": "pass"
+    },
+    {
+      "playlist": "2K1fCErsUe7XzymuFTGPgy/index.m3u8",
+      "segment": "seg-1-v1.ts",
+      "sequence": 1,
+      "key_bytes": 16,
+      "aes_padding_valid": true,
+      "decrypted_bytes": 1008056,
+      "ts_188_byte_alignment": true,
+      "all_ts_sync_bytes_valid": true,
+      "has_PAT_PID_0": true,
+      "pids": [
+        0,
+        256,
+        4095
+      ],
+      "result": "pass"
+    },
+    {
+      "playlist": "2O_QFf6xwVR3GXIO3WNDGC/index.m3u8",
+      "segment": "seg-1-v1.ts",
+      "sequence": 1,
+      "key_bytes": 16,
+      "aes_padding_valid": true,
+      "decrypted_bytes": 953912,
+      "ts_188_byte_alignment": true,
+      "all_ts_sync_bytes_valid": true,
+      "has_PAT_PID_0": true,
+      "pids": [
+        0,
+        256,
+        4095
+      ],
+      "result": "pass"
+    },
+    {
+      "playlist": "2y2l6k-elXOhsMKudXytyy/index.m3u8",
+      "segment": "seg-1-v1.ts",
+      "sequence": 1,
+      "key_bytes": 16,
+      "aes_padding_valid": true,
+      "decrypted_bytes": 797496,
+      "ts_188_byte_alignment": true,
+      "all_ts_sync_bytes_valid": true,
+      "has_PAT_PID_0": true,
+      "pids": [
+        0,
+        256,
+        4095
+      ],
+      "result": "pass"
+    }
+  ]
+}
